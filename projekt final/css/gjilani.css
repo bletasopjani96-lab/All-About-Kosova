@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background-color: #f3f3f3;
+    color: #222;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:15px 40px ;
+    background: #0b1a3c;
+    color: white;
+}
+.navbar nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.navbar nav a:hover{
+    text-decoration: underline;
+}
+.container{
+    height: calc(100vh - 70px);
+    background: url(../images/gjilani6.jpg) no-repeat center center;
+    background-size: 100%;
+    display: flex;
+    align-items: center;
+    padding-left: 8%;
+}
+
+.container1 h1{
+    color:gold;
+    font-size: 50px;
+
+}
+.container1 p{
+    color: white;
+    font-size: 20px;
+}
+.main{
+    background-color: white;
+    padding: 80px 8%;
+
+}
+.color{
+    color: gold;
+    font-size: 26px;
+    margin-bottom: 40px;
+}
+.part1{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+ 
+}
+
+.part3{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-direction: row-reverse;
+}
+.part1 img{
+    width: 45%;
+    border-radius: 8px;
+ }
+.part3 img{
+     width: 45%;
+    border-radius: 8px;
+ }
+.part2 h3{
+    color: gold;
+    margin-bottom: 15px;
+
+}
+.part2 p{
+    line-height: 1.6;
+    margin-bottom: 10px;
+
+}
+@media (max-width:768px){
+.part1{
+        flex-direction: column;
+        width: 100%;
+    }
+.part3{
+        flex-direction: column;
+        width: 100%;
+    }
+ .part2{
+        width: 100%;
+    }
+  .navbar{
+        flex-direction: column;
+
+    }
+.container1 h1{
+        font-size:36px ;
+    }
+}

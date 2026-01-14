@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: #f2f2f2;
+    color: #333;
+}
+.navbar {
+    background-color: #1f2a44;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 18px;
+    font-weight: bold;
+}
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+}
+.navbar nav a:hover {
+    text-decoration: underline;
+}
+.container {
+    background:black
+    url("../images/contactus.jpeg");
+    background-size: cover;
+    background-position: center;
+    height: 200px;
+    display: flex;
+    align-items: center;
+}
+.container1 {
+    padding-left: 50px;
+}
+.container1 h1 {
+    color: #d4af37;
+    font-size: 40px;
+}
+.container1 p {
+    color: white;
+    margin-top: 8px;
+}
+.contact {
+    background-color: white;
+    padding: 40px;
+}
+.contact1 {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+}
+.contact2 {
+    flex: 1.2;
+}
+.contact2 label {
+    display: block;
+    margin-bottom: 6px;
+}
+.contact2 input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+.contact2 button {
+    background-color: #2f5fa7;
+    color: white;
+    padding: 10px 26px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+.contact2 button:hover {
+    background-color: #244a82;
+}
+
+.contacti {
+    flex: 1;
+}
+.contacti h3 {
+    margin-bottom: 20px;
+}
+.items {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.items i {
+    width: 36px;
+    height: 36px;
+    background-color: #2f5fa7;
+    border-radius: 50%;
+    margin-right: 12px;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 18px;
+}
+.items i.mail {
+    background-image: url("../images/mailicon.png");
+}
+.items i.pin {
+    background-image: url("../images/pin.png");
+}
+.items i.globe {
+    background-image: url("../images/worldicon.png");
+}
+.map {
+    flex: 0.8;
+}
+.map img {
+    width: 100%;
+    max-width: 200px;
+}
+@media (max-width: 900px) {
+    .contact1 {
+        flex-direction: column;
+    }
+
+    .map img {
+        max-width: 260px;
+    }
+}
+@media (max-width: 500px) {
+.navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+.container1 h1 {
+        font-size: 32px;
+    }
+
+.container {
+        height: 160px;
+    }
+}
